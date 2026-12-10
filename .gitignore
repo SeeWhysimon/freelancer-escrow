@@ -1,0 +1,35 @@
+# Local credentials
+.env
+.env.*
+!/.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies, build products, and run output
+node_modules/
+artifacts/
+coverage/
+/audit/
+/report_handoff/
+npm-debug.log*
+/deployment/*.json
+/deployment/*.txt
+/deployment/*.tmp
+/deployment/session.lock
+
+# Course materials and submission packages
+AGENTS.md
+/report/
+/submission/
+/screenshots/
+*.pdf
+*.zip
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

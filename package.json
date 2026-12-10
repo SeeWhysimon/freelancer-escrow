@@ -1,0 +1,24 @@
+{
+  "name": "freelancer-escrow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "test": "node --test tests/FreelancerEscrow.test.mjs",
+    "audit": "node scripts/audit.mjs",
+    "deploy:sepolia": "node deployment/deploy-sepolia.mjs",
+    "demo:sepolia": "node deployment/demonstrate-sepolia.mjs",
+    "verify:sepolia": "node deployment/verify-etherscan.mjs"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.0.2",
+    "ethers": "6.15.0",
+    "solc": "0.8.30",
+    "ganache": "7.9.2"
+  },
+  "devDependencies": {
+    "@remix-project/remix-analyzer": "0.5.100",
+    "solhint": "6.2.5"
+  }
+}

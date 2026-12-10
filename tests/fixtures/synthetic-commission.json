@@ -1,0 +1,7 @@
+{
+  "commission": "Paper Moon Studio / Tide Studies",
+  "brief": "Create a fictional print poster with a moon, two wave bands and a title.",
+  "format": "600 × 800 SVG",
+  "deliverable": "synthetic-poster-deliverable.svg",
+  "commitment": "Keccak-256 of the exact SVG file bytes, including the final LF."
+}

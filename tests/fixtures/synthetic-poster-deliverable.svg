@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <title>Paper Moon Studio | Tide Studies</title>
+  <rect width="600" height="800" fill="#123b4a"/>
+  <circle cx="420" cy="235" r="130" fill="#f1b463"/>
+  <path d="M0 400 Q150 300 300 400 T600 400 V800 H0Z" fill="#6ba99d"/>
+  <path d="M0 500 Q150 400 300 500 T600 500 V800 H0Z" fill="#e3dfb6"/>
+  <text x="46" y="650" font-family="Georgia,serif" font-size="70" fill="#123b4a">Tide Studies</text>
+  <text x="50" y="708" font-family="sans-serif" font-size="22" fill="#123b4a">PAPER MOON STUDIO / PRINT 01</text>
+</svg>
